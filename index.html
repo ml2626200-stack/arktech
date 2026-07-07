@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ArkTech Trade — 跨境电商与供应链解决方案提供商">
+  <title>ArkTech Trade — 跨境电商解决方案</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ========== 导航栏 ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="header__logo">
+        <span class="header__logo-icon">◆</span> ArkTech
+      </a>
+      <nav class="header__nav" id="nav">
+        <ul class="header__menu">
+          <li><a href="#home" class="header__link">首页</a></li>
+          <li><a href="#about" class="header__link">关于</a></li>
+          <li><a href="#services" class="header__link">服务</a></li>
+          <li><a href="#contact" class="header__link">联系</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="切换主题" title="切换亮色/暗色模式">☀️</button>
+        <button class="hamburger" id="hamburger" aria-label="菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== Hero 区域 ========== -->
+    <section class="hero" id="home">
+      <!-- 背景装饰 -->
+      <div class="hero__bg">
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+        <div class="hero__grid"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          全球跨境电商解决方案
+        </div>
+        <h1 class="hero__title">
+          连接世界贸易<br>
+          <span class="hero__highlight">驱动品牌出海</span>
+        </h1>
+        <p class="hero__desc">
+          ArkTech Trade 致力于为中国品牌提供一站式跨境电商服务。
+          从供应链管理到海外营销，我们帮助您的产品走向全球市场。
+        </p>
+        <div class="hero__cta">
+          <a href="#services" class="btn btn--primary">了解我们的服务</a>
+          <a href="#contact" class="btn btn--outline">获取合作方案</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num">200+</span>
+            <span class="hero__stat-label">服务企业</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">30+</span>
+            <span class="hero__stat-label">覆盖国家</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">¥5亿+</span>
+            <span class="hero__stat-label">年交易额</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 关于我们 ========== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">关于我们</span>
+          <h2 class="section__title">助力中国品牌<br>走向世界舞台</h2>
+          <p class="section__subtitle">
+            ArkTech Trade 成立于 2020 年，是一家专注于跨境电商领域的科技贸易公司。
+            我们通过技术驱动的供应链管理和本土化运营策略，帮助中国优质品牌高效进入海外市场。
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__card">
+            <div class="about__card-icon">🎯</div>
+            <h3>我们的使命</h3>
+            <p>用技术和数据赋能中国品牌，降低出海门槛，让每一件好产品都能触达全球消费者。</p>
+          </div>
+          <div class="about__card">
+            <div class="about__card-icon">🔭</div>
+            <h3>我们的愿景</h3>
+            <p>成为亚洲领先的跨境电商服务商，构建连接中国制造与全球市场的数字化桥梁。</p>
+          </div>
+          <div class="about__card">
+            <div class="about__card-icon">💎</div>
+            <h3>核心价值</h3>
+            <p>诚信、高效、创新。我们坚持数据驱动决策，以客户增长为唯一的成功指标。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 数据统计 ========== -->
+    <section class="counter section">
+      <div class="container">
+        <div class="counter__grid">
+          <div class="counter__item">
+            <span class="counter__icon">👥</span>
+            <span class="counter__num" data-target="200">0</span>
+            <span class="counter__label">服务企业客户</span>
+          </div>
+          <div class="counter__item">
+            <span class="counter__icon">🌍</span>
+            <span class="counter__num" data-target="30">0</span>
+            <span class="counter__label">覆盖国家和地区</span>
+          </div>
+          <div class="counter__item">
+            <span class="counter__icon">📦</span>
+            <span class="counter__num" data-target="5000">0</span>
+            <span class="counter__label">累计出海 SKU</span>
+          </div>
+          <div class="counter__item">
+            <span class="counter__icon">🤝</span>
+            <span class="counter__num" data-target="50">0</span>
+            <span class="counter__label">生态合作伙伴</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 我们的服务 ========== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">核心服务</span>
+          <h2 class="section__title">一站式跨境电商解决方案</h2>
+          <p class="section__subtitle">从选品到配送，从运营到营销，我们提供全链路服务</p>
+        </div>
+
+        <div class="services__grid">
+          <div class="service-card">
+            <div class="service-card__icon">
+              <span>🛒</span>
+            </div>
+            <h3 class="service-card__title">多平台电商运营</h3>
+            <p class="service-card__desc">
+              覆盖 Amazon、eBay、Shopee、TikTok Shop 等主流平台。从店铺搭建、Listing 优化到广告投放，全托管运营服务。
+            </p>
+            <ul class="service-card__list">
+              <li>平台入驻与店铺搭建</li>
+              <li>Listing 优化与 SEO</li>
+              <li>广告投放与优化</li>
+              <li>订单管理与客服</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">
+              <span>🔗</span>
+            </div>
+            <h3 class="service-card__title">供应链管理</h3>
+            <p class="service-card__desc">
+              整合优质供应商资源，提供从源头采购、质量检验到国际物流的一体化供应链解决方案。
+            </p>
+            <ul class="service-card__list">
+              <li>源头工厂直采</li>
+              <li>产品质量检验</li>
+              <li>海外仓储配送</li>
+              <li>退换货管理</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">
+              <span>📈</span>
+            </div>
+            <h3 class="service-card__title">品牌出海策划</h3>
+            <p class="service-card__desc">
+              为品牌量身定制出海策略。从市场调研、品牌定位到本土化内容营销，构建全球化品牌形象。
+            </p>
+            <ul class="service-card__list">
+              <li>海外市场调研</li>
+              <li>品牌定位与 VI 设计</li>
+              <li>社交媒体运营</li>
+              <li>KOL 红人营销</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">
+              <span>📊</span>
+            </div>
+            <h3 class="service-card__title">数据分析服务</h3>
+            <p class="service-card__desc">
+              基于大数据和 AI 技术，提供市场趋势分析、竞品研究、销售预测，帮助品牌做更聪明的决策。
+            </p>
+            <ul class="service-card__list">
+              <li>市场趋势分析</li>
+              <li>竞品数据监控</li>
+              <li>销售数据洞察</li>
+              <li>定制化数据报表</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">
+              <span>🌐</span>
+            </div>
+            <h3 class="service-card__title">独立站搭建</h3>
+            <p class="service-card__desc">
+              使用 Shopify、WooCommerce 等平台，为品牌搭建高性能、高转化的独立电商网站，打造私域流量池。
+            </p>
+            <ul class="service-card__list">
+              <li>Shopify 店铺搭建</li>
+              <li>个性化主题定制</li>
+              <li>支付与物流对接</li>
+              <li>SEO 与性能优化</li>
+            </ul>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">
+              <span>🎓</span>
+            </div>
+            <h3 class="service-card__title">出海咨询服务</h3>
+            <p class="service-card__desc">
+              提供跨境电商全流程咨询，包括合规、税务、知识产权保护等专业服务，让品牌出海无忧。
+            </p>
+            <ul class="service-card__list">
+              <li>跨境合规咨询</li>
+              <li>税务筹划</li>
+              <li>知识产权保护</li>
+              <li>海外公司注册</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 联系我们 ========== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">联系我们</span>
+          <h2 class="section__title">开启您的出海之旅</h2>
+          <p class="section__subtitle">无论您是工厂、品牌方还是创业者，都欢迎与我们联系</p>
+        </div>
+
+        <div class="contact__wrapper">
+          <div class="contact__info">
+            <div class="contact__item">
+              <span class="contact__icon">📍</span>
+              <div>
+                <h4>公司地址</h4>
+                <p>中国浙江省杭州市余杭区未来科技城</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon">📧</span>
+              <div>
+                <h4>电子邮箱</h4>
+                <p>contact@arktech-trade.com</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon">📞</span>
+              <div>
+                <h4>联系电话</h4>
+                <p>+86 400-888-9999</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon">💬</span>
+              <div>
+                <h4>官方微信</h4>
+                <p>ArkTech-Trade</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form" id="contactForm">
+            <div class="contact__form-row">
+              <input type="text" placeholder="您的姓名" class="contact__input" required>
+              <input type="email" placeholder="公司邮箱" class="contact__input" required>
+            </div>
+            <input type="text" placeholder="公司名称" class="contact__input">
+            <select class="contact__input" required>
+              <option value="">选择感兴趣的服务</option>
+              <option value="ecommerce">多平台电商运营</option>
+              <option value="supplychain">供应链管理</option>
+              <option value="brand">品牌出海策划</option>
+              <option value="data">数据分析服务</option>
+              <option value="website">独立站搭建</option>
+              <option value="consulting">出海咨询服务</option>
+            </select>
+            <textarea placeholder="请简述您的需求..." class="contact__input contact__textarea" rows="4"></textarea>
+            <button type="submit" class="btn btn--primary btn--full">提交咨询</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">◆ ArkTech Trade</span>
+        <p>跨境电商解决方案提供商</p>
+      </div>
+      <div class="footer__links">
+        <h4>快速导航</h4>
+        <a href="#home">首页</a>
+        <a href="#about">关于我们</a>
+        <a href="#services">核心服务</a>
+        <a href="#contact">联系我们</a>
+      </div>
+      <div class="footer__links">
+        <h4>服务项目</h4>
+        <a href="#services">电商运营</a>
+        <a href="#services">供应链管理</a>
+        <a href="#services">品牌出海</a>
+        <a href="#services">数据分析</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; 2026 ArkTech Trade. All rights reserved. 浙ICP备XXXXXXXX号</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
